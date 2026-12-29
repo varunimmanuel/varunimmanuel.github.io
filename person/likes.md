@@ -76,15 +76,14 @@ Also interesting
 
 [In the Hot Debate on the Origins of Life, Scientists May Have Been Asking the Wrong Question“There’s nothing more exciting for a scientific field than a moment of crisis,” said one origins-of-life expert. “That’s when I think breakthroughs happen.”](https://www.google.com/url?q=https%3A%2F%2Fwww.wired.com%2Fstory%2Fin-the-hot-debate-on-the-origins-of-life-scientists-may-have-been-asking-the-wrong-question%2F&sa=D&sntz=1&usg=AOvVaw0MOkpLU3BGogs5K4jL5u3w)
 
-## A classic Campbell story: Two or more characters meet; through shared experiences, they are compelled either to undertake a quest or to confront the consequences of their choices. In the process, they undergo individual and relational transformations, ultimately resolving or dissolving the quest or the consequences. 
-
-Exercise: Can you think of a story involving this girl, the fishermen in the background, and the crab?
 
 
 
 
 
-## https://en.wikipedia.org/wiki/Incomplete_Nature 
+
+
+## The Book "Incomplete_Nature" 
 
   
 
