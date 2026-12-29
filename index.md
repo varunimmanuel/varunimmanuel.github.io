@@ -1,12 +1,13 @@
 ---
 layout: default
 title: Person
+---
+
 <img
   class="home-corner-gif home-corner-gif--top-right"
-  src="{{ 'home.gif' | relative_url }}"
+  src="{{ '/home.gif' | relative_url }}"
   alt="Theoretical Physicist &amp; Philosopher"
 >
----
 Welcome everyone!!!
 
 
