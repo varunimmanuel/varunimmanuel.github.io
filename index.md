@@ -1,8 +1,14 @@
 ---
 layout: default
 title: Person
+<img
+  class="home-corner-gif home-corner-gif--top-right"
+  src="{{ 'home.gif' | relative_url }}"
+  alt="Theoretical Physicist &amp; Philosopher"
+>
 ---
 Welcome everyone!!!
+
 
 I’m Varun; I was born on January 22, 1996, in Madurai, a city with a history dating back to the pre-modern era. I am a physics educator by profession and a theoretical physicist and philosopher of physics by avocation. I recently completed my Physics PhD in August 2026 at the University at Albany, State University of New York.
 
