@@ -1,0 +1,11 @@
+body{background:#c0c0c0 repeating-linear-gradient(45deg,#c0c0c0 0 3px,#bababa 3px 6px);color:#000;font:18px/1.5 "Times New Roman",Tinos,serif;margin:0;padding:16px}
+#page{max-width:44em;margin:auto;background:#fff;border:3px ridge #ddd;padding:12px 24px;overflow-wrap:break-word}
+header{text-align:center}
+h1{color:#000080;margin:.3em 0 0;font-size:2.2em}
+h2{color:#800000;font-size:1.4em}
+a:link{color:#00e}a:visited{color:#551a8b}a:active{color:#f00}
+hr{border:0;height:4px;border-top:2px solid #808080;border-bottom:2px solid #ddd}
+dt{font-weight:bold}dd{margin-bottom:.6em}
+pre{overflow-x:auto;background:#eee;padding:8px;border:2px inset #ddd}
+img{max-width:100%}
+nav a.section:link,nav a.section:visited{color:#000;text-decoration:none}

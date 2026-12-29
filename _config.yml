@@ -1,0 +1,3 @@
+title: Varun Immanuel
+permalink: /blog/:year/:month/:title/
+exclude: [import_site.py]
