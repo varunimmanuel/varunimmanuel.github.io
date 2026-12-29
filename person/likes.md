@@ -93,5 +93,7 @@ The idea is Terrence Deacon's account of the causal efficacy of absential phenom
 
 Until I encountered Deacon, Chalmers's property dualism appeared to me to be the most promising among the existing approaches. Now, Deacon's does. Property dualism and Deacon's approach share some common ground, particularly in that neither requires positing an additional substance, and neither dismisses the phenomena in question as illusory. However, Deacon's approach seems more convincing still because it offers a possible route toward formalizing and systematizing what might be called the "nonphysical" aspects of reality. Property dualism, by contrast, seems to offer little comparable theoretical promise: simply asserting that objects possess both physical and mental properties does not, in itself, provide a framework for explaining how the latter arise or acquire causal efficacy. It also leaves room for an easy conflation with panpsychism, as I just discovered in my own thinking.
 
+{% endraw %}
+
 
 
