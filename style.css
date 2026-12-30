@@ -10,7 +10,7 @@ pre{overflow-x:auto;background:#eee;padding:8px;border:2px inset #ddd}
 img{max-width:100%}
 nav a.section:link,nav a.section:visited{color:#000;text-decoration:none}
 
-.home-corner-gif{position:fixed !important;top:64px !important;width:auto;height:auto;max-width:min(180px,28vw);image-rendering:pixelated;z-index:50;pointer-events:none}
+.home-corner-gif{position:absolute !important;;top:64px !important;width:auto;height:auto;max-width:min(180px,28vw);image-rendering:pixelated;z-index:50;pointer-events:none}
 .home-corner-gif--top-right{top:64px;right:min(120px,6vw)}
 .home-corner-gif--top-left{top:64px;left:min(100px,6vw)}
 
