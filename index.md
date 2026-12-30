@@ -4,6 +4,7 @@ title: Person
 ---
 
 <img class="home-corner-gif home-corner-gif--top-right" src="{{ '/banner.png' | relative_url }}" alt="Theoretical Physicist &amp; Philosopher">
+<img class="home-corner-gif home-corner-gif--top-left" src="{{ '/trumpet.png' | relative_url }}" alt="Trumpet">
 
 Welcome everyone!!!
 
