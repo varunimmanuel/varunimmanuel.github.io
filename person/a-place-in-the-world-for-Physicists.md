@@ -1,7 +1,7 @@
 ---
 layout: "default"
 title: "A Place in the World for Physicists"
-permalink: "/person/a-place-in-the-world.html"
+permalink: "/person/a-place-in-the-world-for-Physicists.html"
 ---
 {% raw %}
 ## A Place in the World for Physicists
