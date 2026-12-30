@@ -1,6 +1,5 @@
-body{background:#c0c0c0 repeating-linear-gradient(45deg,#c0c0c0 0 3px,#bababa 3px 6px);color:#000;font:18px/1.5 "Times New Roman",Tinos,serif;margin:0;padding:16px}
+body{background:#c0c0c0 repeating-linear-gradient(45deg,#c0c0c0 0 3px,#bababa 3px 6px);color:#000;font:18px/1.5 "Times New Roman",Tinos,serif;margin:0;padding:0}
 #page{min-height:100vh;box-sizing:border-box;background:#fdf6e3;padding:12px 4vw;overflow-wrap:break-word}
-body{padding:0}
 header{text-align:center}
 h1{color:#000080;margin:.3em 0 0;font-size:2.2em}
 h2{color:#800000;font-size:1.4em}
@@ -11,7 +10,13 @@ pre{overflow-x:auto;background:#eee;padding:8px;border:2px inset #ddd}
 img{max-width:100%}
 nav a.section:link,nav a.section:visited{color:#000;text-decoration:none}
 
-.home-corner-gif{position:fixed;top:16px;width:auto;height:auto;max-width:180px;image-rendering:pixelated;z-index:50;pointer-events:none}
-.home-corner-gif--top-right{top:64px;right:120px}
-.home-corner-gif--top-left{left:100px}
-@media (max-width:900px){.home-corner-gif{display:none}}
+.home-corner-gif{position:fixed;top:64px;width:auto;height:auto;max-width:min(180px,28vw);image-rendering:pixelated;z-index:50;pointer-events:none}
+.home-corner-gif--top-right{top:64px;right:min(120px,6vw)}
+.home-corner-gif--top-left{top:64px;left:min(100px,6vw)}
+
+@media (max-width:700px){
+  .home-corner-gif{top:12px;max-width:96px}
+  .home-corner-gif--top-right{right:12px}
+  .home-corner-gif--top-left{left:12px}
+  #page{padding-top:84px}
+}
