@@ -8,6 +8,7 @@ title: Person
 
 Dear Friends, Students and Colleagues,
 
+There is no better time than now to learn, research, and commune in the understanding of the foundations of our physical world, and our place in it, and I hope to be your friend, comrade, and teacher in this exciting and numinous endeavour.
 
 I’m Varun; I was born on January 22, 1996, in Madurai, a city with a history dating back to the pre-modern era. I am a physics educator by profession and a theoretical physicist and philosopher of physics by avocation. I recently completed my Physics PhD in August 2026 at the University at Albany, State University of New York.
 
