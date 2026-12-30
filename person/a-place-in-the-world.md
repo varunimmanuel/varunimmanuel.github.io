@@ -1,10 +1,10 @@
 ---
 layout: "default"
-title: "A Place in The World"
+title: "A Place in the World for Physicists"
 permalink: "/person/a-place-in-the-world.html"
 ---
 {% raw %}
-## A Place in The World
+## A Place in the World for Physicists
 
 There is no better time than now to learn, research, and deepen our understanding of the foundations of the physical world. Personally, I find this pursuit to be an exciting and profoundly numinous experience. Please do not be alarmed by the rising capabilities of artificial intelligence. The humanity in physics, not to mention the employability of physicists, is, I believe, here to stay. That is because the healthy pursuit of truth about the physical world has never been exclusively about who is analytically intelligent. It has also been about more irreplaceable aspects of the human experience, such as individual curiosity, personal fulfilment derived from the search for insight, and the individual satisfaction of witnessing the truth.
 
