@@ -8,7 +8,17 @@ title: Person
 
 Dear everyone,
 
-There is no better time than now to learn, research, and commune in the understanding of the foundations of our physical world, and our place in it, and I hope to be your friend, comrade, student, and teacher in this exciting and numinous endeavour.
+There is no better time than now to learn, research, and commune in the understanding of the foundations of our physical world, and our place in it, and I hope to be your friend, comrade, student, and teacher in this exciting and numinous endeavour. Please do not be alarmed by the rising capabilities of artificial intelligence. The humanity in physics, not to mention the employability of physicists, is, I believe, here to stay. That is because the healthy pursuit of truth about the physical world has never been exclusively about who is analytically intelligent. It has also been about more irreplaceable aspects of the human experience, such as individual curiosity, personal fulfilment derived from the search for insight, and the individual satisfaction of witnessing the truth.
+
+It is not sensible to speak of replacing these individual pleasures (just as it is not sensible to speak of replacing my phenomenally significant experience of looking at the stars with AI, or even with another human being, for that matter; their experience remains theirs).
+
+A similar argument applies to employability. The idea that someone is employed solely to execute a well-defined task, and nothing more, is arguably a product of the industrial era, when people were seen as little more than replaceable cogs keeping a big machine running. Now is an opportunity to move beyond that restrictive worldview.
+
+What is more enduring in employability, I believe, is being trustworthy, honest, accountable, cooperative, and having an individual perspective. All of these qualities are interpersonal and relational. There is not much sense in speaking of "replacing an individual employee" within this more enduring model of employability, just as there is not much sense in speaking of "replacing" a valued and familiar member of a community.
+
+Of course, if someone falls short in their interpersonal competencies, replacement by AI or another human being may still be conceivable. Otherwise, however, replacement brings about a new set of interpersonal dynamics, which are not necessarily better for the community (even if they may improve productivity; what is better for productivity is not necessarily what is better for a community). Nor does replacement preserve the same interpersonal, phenomenological, and shared social reality that previously existed. 
+
+In physics, how to effectively integrate the human element of the discipline with the role of artificial intelligence is an active pedagogical and research-methodological question that we should be investigating alongside our main research interests. Like many others, I am engaging with this endeavour alongside my own main research interests, which are a continuation of my PhD work.
 
  I recently completed my [Physics PhD](https://arxiv.org/abs/2608.18159) in August 2026 at the University at Albany, State University of New York.
 
