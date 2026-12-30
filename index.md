@@ -22,7 +22,9 @@ In physics, how to effectively integrate the human element of the discipline wit
 
 I admit that the stance is less defensible for publicly funded research and industrial jobs, but it is defensible for many other modes of employment, such as teaching, public science outreach, public lecturing and museum roles. Essentially, there are good reasons to retain human practitioners educated in physics in roles where the relationship is partly constitutive of the service. These practitioners can also pursue physics research in the old-fashioned, "small science" way. Nevertheless, industrial and publicly funded research would not be fully replaced by artificial intelligence, although it may end up with a significantly smaller workforce, mainly in supervisory and oversight roles.
 
-I recently completed my [Physics PhD](https://arxiv.org/abs/2608.18159) in August 2026 at the University at Albany, State University of New York. My research interests are in Physics and in Philosophy.
+I position myself as an aspiring teacher by profession and a researcher by avocation against the backdrop of these social, and potentially cultural and economic, changes.
+
+I recently completed my [Physics PhD](https://arxiv.org/abs/2608.18159) in August 2026 at the University at Albany, State University of New York. I am presently searching for teaching jobs. My research interests are in Physics and in Philosophy.
 
 ## Physics Interests
 
