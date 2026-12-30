@@ -6,11 +6,11 @@ title: Person
 <img class="home-corner-gif home-corner-gif--top-right" src="{{ '/banner.png' | relative_url }}" alt="Theoretical Physicist &amp; Philosopher">
 <img class="home-corner-gif home-corner-gif--top-left" src="{{ '/trumpet.png' | relative_url }}" alt="Trumpet">
 
-Dear Friends, Students and Colleagues,
+Dear everyone,
 
 There is no better time than now to learn, research, and commune in the understanding of the foundations of our physical world, and our place in it, and I hope to be your friend, comrade, and teacher in this exciting and numinous endeavour.
 
-I’m Varun; I was born on January 22, 1996, in Madurai, a city with a history dating back to the pre-modern era. I am a physics educator by profession and a theoretical physicist and philosopher of physics by avocation. I recently completed my Physics PhD in August 2026 at the University at Albany, State University of New York.
+ I recently completed my Physics PhD in August 2026 at the University at Albany, State University of New York.
 
 ## Physics Interests
 
