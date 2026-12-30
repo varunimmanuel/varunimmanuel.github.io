@@ -20,6 +20,8 @@ Of course, if someone falls short in their interpersonal competencies, replaceme
 
 In physics, how to effectively integrate the human element of the discipline with the role of artificial intelligence is an active pedagogical and research-methodological question that we should be pondering alongside our primary research interests. Like many of my colleagues, I am addressing this need by actively participating in physics and philosophical research (which are not directly related to artificial intelligence), as well as engaging with other researchers, amid the growing role of artificial intelligence in our lives. In doing so, I am learning through practical experience rather than attempting to find a solution to this problem through purely intellectual means. My stance on physics in this age stems from this personal experience.
 
+I admit that the stance is less defensible for publicly funded research and industrial jobs, but it is defensible for many other modes of employment, such as teaching, public science outreach, public lecturing and museum roles. Essentially, there are good reasons to retain human practitioners educated in physics in roles where the relationship is partly constitutive of the service. These practitioners can also pursue physics research in the old-fashioned, "small science" way. Nevertheless, industrial and publicly funded research would not be fully replaced by artificial intelligence, although it may end up with a significantly smaller workforce, mainly in supervisory and oversight roles.
+
 I recently completed my [Physics PhD](https://arxiv.org/abs/2608.18159) in August 2026 at the University at Albany, State University of New York. My research interests are in Physics and in Philosophy.
 
 ## Physics Interests
