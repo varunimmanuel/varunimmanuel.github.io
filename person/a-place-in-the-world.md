@@ -1,7 +1,7 @@
 ---
 layout: "default"
-title: "Likes"
-permalink: "/person/A Place in The World.html"
+title: "A Place in The World"
+permalink: "/person/a-place-in-the-world.html"
 ---
 {% raw %}
 ## A Place in The World
