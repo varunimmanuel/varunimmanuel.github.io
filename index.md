@@ -6,9 +6,9 @@ title: Person
 <img class="home-corner-gif home-corner-gif--top-right" src="{{ '/banner.png' | relative_url }}" alt="Theoretical Physicist &amp; Philosopher">
 <img class="home-corner-gif home-corner-gif--top-left" src="{{ '/trumpet.png' | relative_url }}" alt="Trumpet">
 
-Dear everyone,
 
-There is no better time than now to learn, research, and commune in the understanding of the foundations of our physical world, and our place in it, and I hope to be your friend, comrade, student, and teacher in this exciting and numinous endeavour. Please do not be alarmed by the rising capabilities of artificial intelligence. The humanity in physics, not to mention the employability of physicists, is, I believe, here to stay. That is because the healthy pursuit of truth about the physical world has never been exclusively about who is analytically intelligent. It has also been about more irreplaceable aspects of the human experience, such as individual curiosity, personal fulfilment derived from the search for insight, and the individual satisfaction of witnessing the truth.
+
+There is no better time than now to learn, research, and deepen our understanding of the foundations of the physical world. Personally, I find this pursuit to be an exciting and profoundly numinous experience. Please do not be alarmed by the rising capabilities of artificial intelligence. The humanity in physics, not to mention the employability of physicists, is, I believe, here to stay. That is because the healthy pursuit of truth about the physical world has never been exclusively about who is analytically intelligent. It has also been about more irreplaceable aspects of the human experience, such as individual curiosity, personal fulfilment derived from the search for insight, and the individual satisfaction of witnessing the truth.
 
 It is not sensible to speak of replacing these individual pleasures (just as it is not sensible to speak of replacing my phenomenally significant and pleasurable experience of looking at the stars with AI, or even with another human being, for that matter; their experience remains theirs).
 
