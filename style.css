@@ -10,12 +10,12 @@ pre{overflow-x:auto;background:#eee;padding:8px;border:2px inset #ddd}
 img{max-width:100%}
 nav a.section:link,nav a.section:visited{color:#000;text-decoration:none}
 
-.home-corner-gif{position:fixed;top:64px;width:auto;height:auto;max-width:min(180px,28vw);image-rendering:pixelated;z-index:50;pointer-events:none}
+.home-corner-gif{position:fixed !important;top:64px !important;width:auto;height:auto;max-width:min(180px,28vw);image-rendering:pixelated;z-index:50;pointer-events:none}
 .home-corner-gif--top-right{top:64px;right:min(120px,6vw)}
 .home-corner-gif--top-left{top:64px;left:min(100px,6vw)}
 
 @media (max-width:700px){
-  .home-corner-gif{top:12px;max-width:96px}
+  .home-corner-gif{top:12px !important;max-width:96px}
   .home-corner-gif--top-right{right:12px}
   .home-corner-gif--top-left{left:12px}
   #page{padding-top:84px}
