@@ -14,11 +14,11 @@ There is no better time than now to learn, research, and commune in the understa
 
 ## Physics Interests
 
-In my PhD thesis, which focused on the foundations of quantum mechanics, I defended the physical claim that the operational constraints governing the performance of experiments themselves serve as additional postulates of quantum mechanics, constraining the possible behavior of many-particle quantum systems.
+In my PhD thesis on the foundations of quantum mechanics, I defended the physical claim that the operational constraints governing the performance of experiments are themselves fundamental postulates concerning access to physical phenomena, and that these postulates must be incorporated alongside quantum mechanics. These postulates, when considered along with quantum mechanics, suggest new ramifications for many-particle quantum systems.
 
-I think about how irreversibility, mechanical phenomena, thermodynamics, and nonequilibrium macroscopic behavior emerge from microscopic quantum laws that are linear, reversible, and probabilistic, yet still subject to the same means of physical knowledge acquisition as classical mechanics.
+More generally, I think about how irreversibility, mechanical phenomena, thermodynamics, and nonequilibrium macroscopic behavior emerge from, or relate to, microscopic quantum laws (which are still subject to the same means of acquiring physical knowledge as classical mechanics)
 
-In physics, my work falls within the fields of nonequilibrium many-body quantum matter and quantum foundations, on the one hand, and mathematically analyzable complex systems, dynamical systems, and applied epistemology, on the other.
+In physics, my interests falls within the fields of non-equilibrium many-body quantum matter and quantum foundations, on the one hand, and complex systems, dynamical systems, and applied epistemology, on the other.
 
 ## Philosophical Interests
 
