@@ -18,4 +18,7 @@ A meditation on being useful;          in however intentional or unintentio
 Each little island, pondering, however feebly and however briefly, why? why? why? 
 
 before going silent.
+
+Life is neither bitter nor sweet; rather, it is on average bittersweet. A bittersweet life is made, moment by moment, of a bittersweet state of mind. It's vain to seek constant sweetness; it's an overcorrection to become ascetic. The middle path is the bittersweet mind. This state of mind is one that remains expressive of one's deepest wants and desires when the moment arrives, and stays open to the opportunities that could lead to genuine connection and fulfillment. Yet it is also tempered (austere, disciplined, and stoic), comfortable with the reality of being unsettled, distressed, unfulfilled, or uncertain.
+
 {% endraw %}
