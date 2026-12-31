@@ -22,8 +22,6 @@ The closest analogy I have is this. When considering all counterfactual possibil
 
 Similarly, it is not that no one else can make the efforts I put into an activity or service. Many can, and many (including machines) can even do better. And yet my efforts mattered, both to me and to those whom I served. The replacement anxiety over tasks for which getting it done isn't the whole point stems from imagining all the alternative parallel realities at the same time, when in fact there is only one.
 
-In physics, I think this amounts to the end of “shut up and calculate” and the return of the philosopher-physicist archetype.
-
 I admit that how to effectively integrate the human element of doing physics with the role of artificial intelligence is an active pedagogical and research-methodological question that we should be pondering alongside our primary research interests. Like many of my colleagues, I am addressing this need by actively participating in physics and philosophical research (which is not directly related to artificial intelligence), as well as engaging with other researchers, amid the growing role of artificial intelligence in our lives. In doing so, I am learning through practical experience rather than attempting to solve this problem through purely intellectual means. My stance on physics in this age stems from this personal experience. It may evolve as we learn more about how to live and adapt alongside this technology.
 
 I position myself as an aspiring teacher by profession and a researcher by avocation against the backdrop of these social, and potentially cultural and economic, changes.
