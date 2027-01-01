@@ -30,6 +30,8 @@ Research need not drop out, however. Arts councils also support the making of ne
 
 I admit that how to effectively integrate the human element of doing physics with the role of artificial intelligence is an active pedagogical and research-methodological question that we should be pondering alongside our primary research interests. Like many of my colleagues, I am addressing this need by actively participating in physics and philosophical research (which is not directly related to artificial intelligence), as well as engaging with other researchers, amid the growing role of artificial intelligence in our lives. In doing so, I am learning through practical experience rather than attempting to solve this problem through purely intellectual means. My stance on physics in this age stems from this personal experience. It may evolve as we learn more about how to live and adapt alongside this technology.
 
+For more thoughts on learning to live with this ongoing revolution, see [this opinion paper](https://drive.google.com/file/d/18s508LswBZSIqAerAPI6hJouwNFoMUB0/view?usp=sharing) by other people in the field.
+
 I position myself as an aspiring teacher by profession and a researcher by avocation against the backdrop of these social, and potentially cultural and economic, changes.
 
 
