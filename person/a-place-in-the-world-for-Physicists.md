@@ -32,7 +32,10 @@ I admit that how to effectively integrate the human element of doing physics wit
 
 For more thoughts on learning to live with this ongoing revolution, see [this opinion paper](https://drive.google.com/file/d/18s508LswBZSIqAerAPI6hJouwNFoMUB0/view?usp=sharing) by other people in the field.
 
+
 I position myself as an aspiring teacher by profession and a researcher by avocation against the backdrop of these social, and potentially cultural and economic, changes.
+
+As a parting thought, it is said that AI can “speed up research.” I think that idea can be misleading, especially in theoretical physics. AI can reduce drudgery, but it does not (and arguably should not) speed up research. Slow research still has its perks, such as deeper community-level understanding and shared appreciation. Besides, why the hurry? Again, where are we running to?
 
 
 {% endraw %}
