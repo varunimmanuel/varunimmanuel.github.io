@@ -6,7 +6,7 @@ permalink: "/person/likes.html"
 {% raw %}
 ## "what is essential is invisible to the eye"-Antoine de Saint-Exupéry (from 1943 novella "The Little Prince")
 
-I enjoy watching cinema, learning about anthropology, listening to music, and eating good food. I am also learning to make video essay films (in the style of Chris Marker) on YouTube. I have yet to post. Have an eye on [my channel](https://www.youtube.com/@varunimmanuel) for any posts.I [enjoy reading](https://bookclubs.com/) books and listening to audiobooks—mostly non-fiction, but also some novels. [My reading list](https://www.goodreads.com/review/list/206577083?ref=nav_mybooks). 
+I enjoy watching cinema, learning about anthropology, listening to music, and eating good food. I am also learning to make video essay/documentary films on YouTube. I have yet to post. Have an eye on [my channel](https://www.youtube.com/@varunimmanuel) for any posts.I [enjoy reading](https://bookclubs.com/) books and listening to audiobooks—mostly non-fiction, but also some novels. [My reading list](https://www.goodreads.com/review/list/206577083?ref=nav_mybooks). 
 
 Also, I am a [Dudeist](https://drive.google.com/file/d/1nVmL1hDRh3oSAof-9fCLoFuJNM_2x821/view?usp=sharing). If you don't already know, [Dudeism](https://dudeism.com/) is a semi-parody, semi-serious religion based on "The Dude" from the 1998 film The Big Lebowski. I find no other religion as simple and as easy to follow faithfully as Dudeism. Its motto is simple: "To just take it easy, to be dude (easygoing) to everyone I meet, and to keep my mind limber." 
 
